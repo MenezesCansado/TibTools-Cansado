@@ -46,9 +46,9 @@ Agradecimentos aos desenvolvedores e colaboradores do projeto TibiaMaps pelo tra
 
 ## 🚀 Versão atual
 
-**v1.0.2**
+**v2.0**
 
-A versão atual do TibTools Cansado é a **1.0.2**.
+A versão atual do TibTools Cansado é a **2.0**.
 
 Para baixar a versão mais recente, acesse a página de releases:
 
@@ -82,6 +82,19 @@ Quando uma nova versão estiver disponível, o usuário poderá realizar a atual
 ---
 
 ## 📋 Histórico de versões
+
+### v2.0
+
+- Nova interface desenvolvida com PySide6 + QML
+- Interface redesenhada com maior fidelidade ao projeto visual do TibTools Cansado
+- Atualizador de minimapa integrado à nova interface
+- Atualização automática do aplicativo diretamente pela GitHub Release
+- Validação de integridade do executável por SHA-256
+- Sistema de atualização com Updater independente
+- Bloqueio de fechamento durante atualizações para evitar interrupções
+- Indicador visual de atualização em andamento
+- Melhorias na estabilidade e no controle das janelas
+- Organização e melhorias gerais na estrutura do aplicativo
 
 ### v1.0.2
 
